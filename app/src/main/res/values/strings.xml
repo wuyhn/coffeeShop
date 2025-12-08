@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">Coffee</string>
+    <string name="see_all">See all</string>
+    <string name="popular_coffees">Popular Coffees</string>
+    <string name="wish_list">Wish List</string>
+    <string name="profile">Profile</string>
+    <string name="my_order">My order</string>
+    <string name="cart">Cart</string>
+    <string name="explorer">Explorer</string>
+    <string name="search_anything">Search anything</string>
+    <string name="back">Back</string>
 </resources>
